@@ -1,6 +1,9 @@
 Welcome to the OpenXR-Tutorials wiki!
 
-## Trouble Shooting
+## Issues
+### The special Meta key is not working when launching the app from Android Studio.
+* The special Meta key is not working when launching the app by clicking the app icon in the Meta.
+
 ### could not find `AndroidNdkModules`
 * Description
   * ndk contains `AndroidNdkModules.cmake` but Android Studio fails to find the file in sync process.
